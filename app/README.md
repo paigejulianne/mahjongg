@@ -3,20 +3,6 @@
 Mahjong solitaire: nine boards, five tile sets, and every deal guaranteed solvable.
 This is the Flutter source for the game; the compiled web build lives in the repo root.
 
-## Build for Windows
-
-Needs the Flutter SDK and Visual Studio 2022 (or Build Tools) with the
-"Desktop development with C++" workload.
-
-```
-flutter build windows --release
-```
-
-The app is written to `build\windows\x64\runner\Release\`. Ship that whole
-folder (`Mahjongg.exe`, `flutter_windows.dll` and `data\`).
-
-Settings and best times are saved to `%APPDATA%\Mahjongg\settings.json`.
-
 ## Layout
 
 - `lib/models.dart` – tiles, board positions and the nine layouts
